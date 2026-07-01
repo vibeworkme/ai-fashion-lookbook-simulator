@@ -74,19 +74,19 @@ const materialOptions = ["울", "데님", "나일론", "실크", "스웨이드",
 const toolOptions = ["ChatGPT", "Gemini", "Google Mixboard"];
 
 const looks = [
-  { id: "look01", name: "Editorial Coat", model: "East Asian woman, late 20s", style: "에디토리얼", src: "./public/images/look-01-east-asian-woman.png" },
-  { id: "look02", name: "Runway Tailoring", model: "Black man, early 40s", style: "런웨이", src: "./public/images/look-02-black-man.png" },
-  { id: "look03", name: "Street Layering", model: "Latina nonbinary adult, early 30s", style: "스트리트", src: "./public/images/look-03-latina-nonbinary.png" },
-  { id: "look04", name: "Campaign Draping", model: "South Asian woman, early 60s", style: "캠페인", src: "./public/images/look-04-south-asian-woman.png" },
-  { id: "look05", name: "Relaxed Luxury", model: "Middle Eastern man, early 50s", style: "룩북형", src: "./public/images/look-05-middle-eastern-man.png" },
-  { id: "look06", name: "Minimal Trench", model: "White woman, mid 30s", style: "룩북형", src: "./public/images/look-06-minimal-trench.png" },
-  { id: "look07", name: "Street Tailoring", model: "Indigenous North American adult, late 20s", style: "스트리트", src: "./public/images/look-07-street-tailoring.png" },
-  { id: "look08", name: "Campaign Teal", model: "East African woman, early 50s", style: "캠페인", src: "./public/images/look-08-campaign-teal.png" },
-  { id: "look09", name: "Runway Tech", model: "East Asian man, early 20s", style: "런웨이", src: "./public/images/look-09-runway-tech.png" },
-  { id: "look10", name: "Cobalt Streetwear", model: "Black woman, late 20s", style: "스트리트", src: "./public/images/look-10-cobalt-streetwear.png" },
-  { id: "look11", name: "Avant Layers", model: "Southeast Asian nonbinary adult, late 30s", style: "에디토리얼", src: "./public/images/look-11-avant-layers.png" },
-  { id: "look12", name: "Plum Coat", model: "Middle Eastern woman, early 40s", style: "룩북형", src: "./public/images/look-12-plum-coat.png" },
-  { id: "look13", name: "Relaxed Cardigan", model: "Latino man, early 60s", style: "캠페인", src: "./public/images/look-13-relaxed-cardigan.png" }
+  { id: "look01", name: "Editorial Coat", model: "East Asian woman, late 20s", style: "에디토리얼", src: "./images/look-01-east-asian-woman.png" },
+  { id: "look02", name: "Runway Tailoring", model: "Black man, early 40s", style: "런웨이", src: "./images/look-02-black-man.png" },
+  { id: "look03", name: "Street Layering", model: "Latina nonbinary adult, early 30s", style: "스트리트", src: "./images/look-03-latina-nonbinary.png" },
+  { id: "look04", name: "Campaign Draping", model: "South Asian woman, early 60s", style: "캠페인", src: "./images/look-04-south-asian-woman.png" },
+  { id: "look05", name: "Relaxed Luxury", model: "Middle Eastern man, early 50s", style: "룩북형", src: "./images/look-05-middle-eastern-man.png" },
+  { id: "look06", name: "Minimal Trench", model: "White woman, mid 30s", style: "룩북형", src: "./images/look-06-minimal-trench.png" },
+  { id: "look07", name: "Street Tailoring", model: "Indigenous North American adult, late 20s", style: "스트리트", src: "./images/look-07-street-tailoring.png" },
+  { id: "look08", name: "Campaign Teal", model: "East African woman, early 50s", style: "캠페인", src: "./images/look-08-campaign-teal.png" },
+  { id: "look09", name: "Runway Tech", model: "East Asian man, early 20s", style: "런웨이", src: "./images/look-09-runway-tech.png" },
+  { id: "look10", name: "Cobalt Streetwear", model: "Black woman, late 20s", style: "스트리트", src: "./images/look-10-cobalt-streetwear.png" },
+  { id: "look11", name: "Avant Layers", model: "Southeast Asian nonbinary adult, late 30s", style: "에디토리얼", src: "./images/look-11-avant-layers.png" },
+  { id: "look12", name: "Plum Coat", model: "Middle Eastern woman, early 40s", style: "룩북형", src: "./images/look-12-plum-coat.png" },
+  { id: "look13", name: "Relaxed Cardigan", model: "Latino man, early 60s", style: "캠페인", src: "./images/look-13-relaxed-cardigan.png" }
 ];
 
 const styleRecipes = [
