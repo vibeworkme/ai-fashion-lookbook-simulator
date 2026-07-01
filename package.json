@@ -1,0 +1,10 @@
+{
+  "name": "ai-fashion-lookbook-simulator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "수업용 AI 패션 룩북 제작 시뮬레이터",
+  "scripts": {
+    "dev": "python3 -m http.server 5174",
+    "start": "python3 -m http.server 5174"
+  }
+}
